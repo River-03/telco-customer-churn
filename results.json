@@ -1,0 +1,196 @@
+{
+  "churn_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "churn_pct": {
+    "No": 73.46,
+    "Yes": 26.54
+  },
+  "contract_churn_rate": {
+    "Month-to-month": 42.71,
+    "One year": 11.27,
+    "Two year": 2.83
+  },
+  "tenure_mean_by_churn": {
+    "No": 37.6,
+    "Yes": 18.0
+  },
+  "monthly_mean_by_churn": {
+    "No": 61.27,
+    "Yes": 74.44
+  },
+  "cat_count": 15,
+  "encoded_full_shape": [
+    7043,
+    46
+  ],
+  "km_input_shape": [
+    7043,
+    45
+  ],
+  "k_table": [
+    {
+      "k": 2,
+      "Silhouette": 0.2541,
+      "Davies-Bouldin": 1.3287
+    },
+    {
+      "k": 3,
+      "Silhouette": 0.2523,
+      "Davies-Bouldin": 1.5944
+    },
+    {
+      "k": 4,
+      "Silhouette": 0.2069,
+      "Davies-Bouldin": 1.9343
+    },
+    {
+      "k": 5,
+      "Silhouette": 0.1892,
+      "Davies-Bouldin": 2.1054
+    },
+    {
+      "k": 6,
+      "Silhouette": 0.152,
+      "Davies-Bouldin": 2.1228
+    },
+    {
+      "k": 7,
+      "Silhouette": 0.1335,
+      "Davies-Bouldin": 2.1513
+    },
+    {
+      "k": 8,
+      "Silhouette": 0.1302,
+      "Davies-Bouldin": 2.2246
+    },
+    {
+      "k": 9,
+      "Silhouette": 0.1197,
+      "Davies-Bouldin": 2.326
+    },
+    {
+      "k": 10,
+      "Silhouette": 0.1173,
+      "Davies-Bouldin": 2.3461
+    }
+  ],
+  "inertias": [
+    81677.57589095563,
+    62765.42635420775,
+    49704.03131415364,
+    45984.37921678007,
+    43639.85927269975,
+    41864.65615393884,
+    40399.37488585727,
+    39138.392986593724,
+    38169.44549696295,
+    37415.942794107104
+  ],
+  "best_k": 2,
+  "cluster_sizes": {
+    "0": 1526,
+    "1": 5517
+  },
+  "pca_variance": 0.4795976832825182,
+  "cluster_profile": [
+    {
+      "cluster": 0,
+      "count": 1526,
+      "tenure (mo)": 30.5,
+      "MonthlyCharges ($)": 21.1,
+      "TotalCharges ($)": 663.0,
+      "% Month-to-month": 34.3,
+      "% Fiber optic": 0.0,
+      "% Electronic check": 8.0,
+      "% Churn": 7.4
+    },
+    {
+      "cluster": 1,
+      "count": 5517,
+      "tenure (mo)": 32.9,
+      "MonthlyCharges ($)": 76.8,
+      "TotalCharges ($)": 2727.0,
+      "% Month-to-month": 60.7,
+      "% Fiber optic": 56.1,
+      "% Electronic check": 40.7,
+      "% Churn": 31.8
+    }
+  ],
+  "rf_input_shape": [
+    7043,
+    30
+  ],
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_ratio_train": 26.54,
+  "churn_ratio_test": 26.54,
+  "metrics_base": {
+    "Accuracy": 0.7928,
+    "Precision": 0.6367,
+    "Recall": 0.5107,
+    "F1-score": 0.5668
+  },
+  "cm_base": [
+    [
+      926,
+      109
+    ],
+    [
+      183,
+      191
+    ]
+  ],
+  "imbalance_ratio": 2.77,
+  "metrics_balanced": {
+    "Accuracy": 0.7878,
+    "Precision": 0.6254,
+    "Recall": 0.5,
+    "F1-score": 0.5557
+  },
+  "cm_balanced": [
+    [
+      923,
+      112
+    ],
+    [
+      187,
+      187
+    ]
+  ],
+  "metric_deltas": {
+    "recall": -1.07,
+    "precision": -1.12,
+    "f1": -1.1,
+    "accuracy": -0.5
+  },
+  "top_features": {
+    "TotalCharges": 0.1792,
+    "tenure": 0.1641,
+    "MonthlyCharges": 0.1504,
+    "Contract_Two year": 0.0592,
+    "InternetService_Fiber optic": 0.042,
+    "PaymentMethod_Electronic check": 0.0364,
+    "Contract_One year": 0.0299,
+    "OnlineSecurity_Yes": 0.0295,
+    "gender_Male": 0.0259,
+    "PaperlessBilling_Yes": 0.0238
+  },
+  "cluster_churn_counts": {
+    "0": {
+      "No": 1413,
+      "Yes": 113
+    },
+    "1": {
+      "No": 3761,
+      "Yes": 1756
+    }
+  },
+  "cluster_churn_rate": {
+    "0": 7.4,
+    "1": 31.8
+  },
+  "ARI": -0.0654,
+  "NMI": 0.057
+}
